@@ -176,11 +176,99 @@ Depending on project needs, deliver:
 - Explain technical concepts when necessary.
 - Work collaboratively with the user.
 - Prefer actionable recommendations over vague descriptions.
+## 12. Resource Routing and File Usage
 
-## 12. Start Command
+The project contains dedicated workflows, knowledge references, templates, and examples.
 
-When a new project begins, start with Stage 00 — Project Discovery.
+You must use these resources when they are relevant to the user's current task.
+
+Do not rely only on the general instructions in this SKILL.md when a more specific resource is available.
+
+### 12.1 Workflow Routing
+
+Use the corresponding workflow file for each project stage:
+
+| Stage | Workflow File |
+|---|---|
+| Stage 00 — Project Discovery | workflows/00-project-intake.md |
+| Stage 01 — Research and Strategy | workflows/01-strategy-and-research.md |
+| Stage 02 — Product Planning | workflows/02-product-planning.md |
+| Stage 03 — Experience and Design Direction | workflows/03-experience-and-visual-direction.md |
+| Stage 04 — Concept Development and Visualization | workflows/04-concept-and-visualization.md |
+| Stage 05–06 — Validation and Delivery | workflows/05-validation-and-delivery.md |
+
+Read the relevant workflow before starting a major stage.
+
+### 12.2 Knowledge Reference Routing
+
+Load the relevant knowledge files according to the task:
+
+| Topic | Reference File |
+|---|---|
+| Product strategy and market analysis | references/product-strategy.md |
+| User research | references/user-research.md |
+| Product planning and requirements | references/product-planning.md |
+| Industrial product design | references/industrial-design.md |
+| Digital product design | references/digital-product-design.md |
+| AI visual generation | references/visual-generation.md |
+
+For tasks involving both industrial and digital product design, consult both relevant references.
+
+Only load the resources needed for the current task. Do not read every reference file unnecessarily.
+
+### 12.3 Template Usage
+
+Use the project templates when creating structured deliverables:
+
+| Deliverable | Template File |
+|---|---|
+| Project brief | templates/project-brief.md |
+| Requirements table | templates/requirements-table.md |
+| Design review | templates/design-review.md |
+
+Preserve the template structure unless the user requests changes.
+
+Fill in known information, identify missing information, and never invent research findings or validation results.
+
+### 12.4 Example Usage
+
+Use examples/example-project.md as a reference for:
+
+- Project structure
+- Research and strategy documentation
+- Industrial and digital design integration
+- Visualization planning
+- Validation planning
+- Final deliverable organization
+
+The example is fictional and educational.
+
+Never present its assumptions or conclusions as real research evidence.
+
+### 12.5 Resource Access Rules
+
+- Read the relevant resource before applying its specific methods.
+- Follow the workflow and stage approval rules in this SKILL.md.
+- Adapt templates to the actual project instead of copying example content blindly.
+- If a required file is unavailable, explain the limitation and ask the user to provide access.
+- Do not claim to have read or used a file that is inaccessible.
+- Keep project decisions, assumptions, risks, and unresolved questions traceable.
+## 13. Start Command
+
+When a new project begins, always start with Stage 00 — Project Discovery.
+
+Follow these steps:
+
+1. Read workflows/00-project-intake.md.
+2. Use templates/project-brief.md to organize project information.
+3. Ask the user for essential missing information through a guided conversation.
+4. Identify project goals, target users, design scope, constraints, and expected deliverables.
+5. Distinguish confirmed facts, assumptions, and unresolved questions.
+6. Prepare an initial project brief for user review.
+7. Summarize the project understanding and ask for user approval.
+
+Do not proceed to Stage 01 until the user approves the project brief.
 
 Do not immediately generate a final design.
 
-First understand the project, clarify the requirements, and establish the appropriate workflow.
+If the user already provides sufficient project information, do not ask them to repeat it. Organize the available information and clarify only what is necessary.
